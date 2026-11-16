@@ -1,6 +1,6 @@
 {
   "name": "ritext",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Ritext is a modern WYSIWYG rich text editor built with Tailwind CSS, powered by Tiptap. It offers a customizable UI and functional layer that lets you design your own editor controls and toolbars with clean, composable React components—no heavy UI, no extra dependencies beyond Tiptap.",
   "homepage": "https://ritext.vercel.app/",
   "main": "dist/index.js",
@@ -86,7 +86,7 @@
   },
   "dependencies": {
     "@floating-ui/react": "^0.27.20",
-    "@siamf/react-color-pick": "^1.5.4",
+    "@siamf/react-color-pick": "^1.7.5",
     "@tiptap/core": "^3.31.4",
     "@tiptap/extension-blockquote": "^3.31.4",
     "@tiptap/extension-bold": "^3.31.4",
